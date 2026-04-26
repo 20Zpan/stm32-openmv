@@ -8,11 +8,12 @@
 #include <Arduino.h>
 #include "pan_osal.h"
 #include "pan_app_fsm.h"
+#include "pan_bsp.h"
 
-// BSP 初始化（调用 Arduino 库初始化）
-static void PAN_BSP_Init(void) {
-    // Wire.begin() 等已在各服务内部完成，此处可留空或放置额外硬件初始化
-}
+//// BSP 初始化（调用 Arduino 库初始化）
+//static void PAN_BSP_Init(void) {
+//    // Wire.begin() 等已在各服务内部完成，此处可留空或放置额外硬件初始化
+//}
 
 void setup() {
     // BSP 层初始化
